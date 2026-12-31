@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rachel-ie.github.io/IDM-Setup-and-Lifetime-Activation/sitemap.xml
